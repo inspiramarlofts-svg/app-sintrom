@@ -495,4 +495,5 @@ UI += [
 ('Sin hora: te avisamos a las {0}.', 'Sense hora: et donarem avís a les {0}.', 'Sen hora: avisarémoste ás {0}.', 'Ordurik gabe: ordu honetan abisatuko dizugu: {0}.'),
 ('Elige cuándo la tomas.', 'Tria quan la prens.', 'Escolle cando a tomas.', 'Aukeratu noiz hartzen duzun.'),
 ('Dos tomas tienen la misma hora. Cambia la hora de una de ellas.', "Dues preses tenen la mateixa hora. Canvia l'hora d'una d'elles.", 'Dúas tomas teñen a mesma hora. Cambia a hora dunha delas.', 'Bi hartualdik ordu bera dute. Aldatu horietako baten ordua.'),
+('¡Es mañana!', 'És demà!', 'É mañá!', 'Bihar da!'),
 ]
