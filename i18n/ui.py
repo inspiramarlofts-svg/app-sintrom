@@ -475,6 +475,8 @@ UI += [
 ('Ver mi pauta de ayer', "Veure la meva pauta d'ahir", 'Ver a miña pauta de onte', 'Nire atzoko pauta ikusi'),
 ('Ver mi pauta de ese día', "Veure la meva pauta d'aquell dia", 'Ver a miña pauta dese día', 'Egun horretako nire pauta ikusi'),
 ('Volver a la pregunta', 'Tornar a la pregunta', 'Volver á pregunta', 'Galderara itzuli'),
+('Tu hoja completa', 'La teva fulla sencera', 'A túa folla completa', 'Zure orri osoa'),
+('Ver la hoja completa más grande', 'Veure la fulla sencera més gran', 'Ver a folla completa máis grande', 'Orri osoa handiago ikusi'),
 ('Añadir', 'Afegir', 'Engadir', 'Gehitu'),
 ('Tomada a las {0}', 'Presa a les {0}', 'Tomada ás {0}', 'Hartua, ordua: {0}'),
 ('Ver la dosis más grande', 'Veure la dosi més gran', 'Ver a dose máis grande', 'Dosia handiago ikusi'),
