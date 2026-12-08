@@ -90,7 +90,9 @@ def full(u):
         pv = v
         for k in range(4):
             prev = pv - timedelta(days=28 + 7 * (k % 2))
-            dr.text((120, y), '%s   %d,%d  Sintrom 4 mg    %s mg    %s' % (prev.strftime('%d/%m/%Y'), rng.randint(1, 3), rng.randint(0, 9), rng.choice(['6,5', '7', '8']), pv.strftime('%d/%m/%Y')), font=F(SERIF, 22), fill=(0, 0, 0)); y += 28
+            e, d, ds = rng.randint(1, 3), rng.randint(0, 9), rng.choice(['6,5', '7', '8'])
+            u.setdefault('historial', []).append({'fecha': prev.isoformat(), 'inr': '%d,%d' % (e, d), 'dosis': ds, 'proxima': pv.isoformat()})
+            dr.text((120, y), '%s   %d,%d  Sintrom 4 mg    %s mg    %s' % (prev.strftime('%d/%m/%Y'), e, d, ds, pv.strftime('%d/%m/%Y')), font=F(SERIF, 22), fill=(0, 0, 0)); y += 28
             pv = prev
         y += 16
         dr.text((120, y), 'DATOS DE LA VISITA', font=F(SANS, 28), fill=(0, 0, 0)); y += 42
