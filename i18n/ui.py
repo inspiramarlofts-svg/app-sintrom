@@ -112,6 +112,7 @@ UI = [
 ('Fecha del control', 'Data del control', 'Data do control', 'Kontrolaren data'),
 ('Guardar', 'Guardar', 'Gardar', 'Gorde'),
 ('Anteriores', 'Anteriors', 'Anteriores', 'Aurrekoak'),
+('{0} mg a la semana', '{0} mg a la setmana', '{0} mg á semana', 'Astean {0} mg'),
 ('Mis tomas', 'Les meves preses', 'As miñas tomas', 'Nire hartualdiak'),
 ('Últimos 30 días', 'Últims 30 dies', 'Últimos 30 días', 'Azken 30 egunak'),
 ('Compartir con quien te ayuda o con tu médico', "Compartir amb qui t'ajuda o amb el teu metge", 'Compartir con quen che axuda ou co teu médico', 'Partekatu laguntzen dizunarekin edo zure medikuarekin'),
