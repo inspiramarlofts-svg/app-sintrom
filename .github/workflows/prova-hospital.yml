@@ -1,0 +1,45 @@
+name: App Android (prova hospital)
+
+# Private test build for a hospital contact: same app as the latest branch, without the GVA logo.
+# Publishes the pre-release "prova-hospital" (direct APK link) and the bundle for Google Play internal testing.
+on:
+  push:
+    branches: [claude/project-thread-01ynlm]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci
+      - run: npm run sync
+      - name: Build APK and bundle
+        working-directory: android
+        run: chmod +x gradlew && ./gradlew assembleDebug bundleRelease --no-daemon
+      - run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk PautApp-prova.apk
+          cp android/app/build/outputs/bundle/release/app-release.aab PautApp-prova-play.aab
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PautApp-prova
+          path: |
+            PautApp-prova.apk
+            PautApp-prova-play.aab
+      - name: Publish download link
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete prova-hospital --yes --cleanup-tag || true
+          gh release create prova-hospital PautApp-prova.apk PautApp-prova-play.aab --prerelease --target "$GITHUB_SHA" --title "PautApp · versión de prueba" --notes "Versión de prueba de PautApp. Abre este enlace desde el móvil Android y toca PautApp-prova.apk para instalarla. PautApp-prova-play.aab es el archivo para la prueba interna de Google Play. PautApp no es una aplicación médica: solo ayuda a recordar la pauta de tu médico."
