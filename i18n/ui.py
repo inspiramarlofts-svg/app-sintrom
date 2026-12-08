@@ -499,4 +499,11 @@ UI += [
 ('Elige cuándo la tomas.', 'Tria quan la prens.', 'Escolle cando a tomas.', 'Aukeratu noiz hartzen duzun.'),
 ('Dos tomas tienen la misma hora. Cambia la hora de una de ellas.', "Dues preses tenen la mateixa hora. Canvia l'hora d'una d'elles.", 'Dúas tomas teñen a mesma hora. Cambia a hora dunha delas.', 'Bi hartualdik ordu bera dute. Aldatu horietako baten ordua.'),
 ('¡Es mañana!', 'És demà!', 'É mañá!', 'Bihar da!'),
+('¿Están bien estos datos?', 'Estan bé aquestes dades?', 'Están ben estes datos?', 'Datu hauek ondo daude?'),
+('Míralos en tu hoja de papel. Si falta alguno o está mal, escríbelo tú.', "Mira-les al teu full de paper. Si en falta alguna o està malament, escriu-la tu.", 'Mira os na túa folla de papel. Se falta algún ou está mal, escríbeo ti.', 'Begiratu zure paperezko orrian. Bat falta bada edo gaizki badago, idatzi zuk.'),
+('Tu último INR', "El teu últim INR", 'O teu último INR', 'Zure azken INRa'),
+('Fecha', 'Data', 'Data', 'Data'),
+('Turno', 'Torn', 'Quenda', 'Txanda'),
+('Lo que está en naranja no lo he podido leer. Escríbelo mirando tu hoja, o déjalo vacío si no lo pone.', "El que està en taronja no ho he pogut llegir. Escriu-ho mirant el teu full, o deixa-ho buit si no hi surt.", 'O que está en laranxa non o puiden ler. Escríbeo mirando a túa folla, ou déixao baleiro se non o pon.', 'Laranjaz dagoena ezin izan dut irakurri. Idatzi zure orriari begira, edo utzi hutsik ez badago.'),
+('Puedes cambiarlos cuando quieras tocando «INR anterior» o «Próximo control» en Hoy.', "Els pots canviar quan vulguis tocant «INR anterior» o «Pròxim control» a Avui.", 'Podes cambialos cando queiras tocando «INR anterior» ou «Próximo control» en Hoxe.', 'Nahi duzunean alda ditzakezu Gaur pantailan «Aurreko INRa» edo «Hurrengo kontrola» sakatuta.'),
 ]
