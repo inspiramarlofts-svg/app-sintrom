@@ -24,7 +24,7 @@ Para una demostración a la Generalitat Valenciana, copia `gva.ejemplo.json` com
 
 ## Idiomas
 
-La app está en castellano, català/valencià (un solo texto), galego y euskara. El texto de `src/app.html` en castellano es la clave; las traducciones están en `i18n/ui.py` (interfaz) y `i18n/legal_*.html` (aviso legal y privacidad). Tras cambiarlas: `python3 i18n/build.py src/app.html`.
+La app está en castellano, valencià/català (un solo texto), inglés y francés (desde la 0.31; el gallego y el euskera se quitaron y quien los tenía pasa a castellano). Las traducciones al inglés y al francés las escribió una IA: conviene que las revise un nativo. El texto de `src/app.html` en castellano es la clave; las traducciones están en `i18n/ui.py` (interfaz) y `i18n/legal_*.html` (aviso legal y privacidad). Tras cambiarlas: `python3 i18n/build.py src/app.html`.
 
 ## Familia
 
