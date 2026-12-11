@@ -39,8 +39,8 @@ function properAvis(f) {
 const TXT = {
   es: { t: '{0} no ha confirmado', b: 'Todavía no ha confirmado: {0}. Puede que se le haya olvidado o que el móvil no tenga internet.' },
   ca: { t: '{0} no ho ha confirmat', b: 'Encara no ha confirmat: {0}. Pot ser que se li hagi oblidat o que el mòbil no tingui internet.' },
-  gl: { t: '{0} non o confirmou', b: 'Aínda non confirmou: {0}. Pode que se lle esquecese ou que o móbil non teña internet.' },
-  eu: { t: '{0}(e)k ez du berretsi', b: 'Oraindik ez du berretsi: {0}. Agian ahaztu egin zaio edo mugikorrak ez du Internetik.' }
+  en: { t: '{0} has not confirmed', b: 'Not confirmed yet: {0}. They may have forgotten, or their phone may have no internet.' },
+  fr: { t: "{0} n'a pas confirmé", b: "Pas encore confirmé : {0}. Il ou elle a peut-être oublié, ou son téléphone n'a pas Internet." }
 };
 const hhmm = (ms) => new Date(ms).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
 function textAvis(idioma, nomPacient, items) {
